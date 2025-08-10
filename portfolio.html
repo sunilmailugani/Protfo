@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mailugani Sunil — AI Enthusiast</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#06b6d4;--muted:#9aa4b2;--glass:rgba(255,255,255,0.03);}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial; margin:0; background:linear-gradient(180deg,#071025 0%, #071625 100%); color:#e6eef6; -webkit-font-smoothing:antialiased}
+    .container{max-width:980px;margin:36px auto;padding:28px}
+    .card{background:var(--glass);border-radius:14px;padding:26px;box-shadow:0 6px 24px rgba(2,6,23,0.6);backdrop-filter: blur(6px)}
+    header{display:flex;gap:20px;align-items:center}
+    img.avatar{width:120px;height:120px;border-radius:12px;object-fit:cover;border:2px solid rgba(255,255,255,0.06)}
+    h1{margin:0;font-size:28px}
+    .tagline{color:var(--accent);margin-top:6px;font-weight:600}
+    .about{margin-top:14px;line-height:1.6;color:#cfe7f2}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:20px}
+    .section{background:transparent;padding:16px;border-radius:10px}
+    .skills .pill{display:inline-block;padding:8px 10px;margin:6px 6px 0 0;border-radius:999px;background:rgba(255,255,255,0.03);color:var(--muted);font-weight:600;font-size:13px}
+    .projects .project{padding:14px;border-radius:10px;margin-bottom:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));}
+    .projects h3{margin:0 0 8px 0}
+    .meta{color:var(--muted);font-size:13px;margin-top:8px}
+    .certs li{margin-bottom:6px}
+    footer{margin-top:18px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+    .contact a{color:var(--accent);text-decoration:none;margin-right:12px;font-weight:600}
+    @media (max-width:880px){.grid{grid-template-columns:1fr;}.avatar{width:96px;height:96px}}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent);text-decoration:none;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <img class="avatar" src="MyPic.jpg" alt="Mailugani Sunil" />
+        <div>
+          <h1>Mailugani Sunil</h1>
+          <div class="tagline">AI Enthusiast</div>
+          <p class="about">I am a passionate and detail-oriented fresher with a strong interest in Generative AI, machine learning, and full-stack development. Skilled in Java, Python, and modern frameworks, I enjoy building intelligent solutions that combine backend efficiency with AI-powered features. With a foundation in cloud technologies, NLP, and prompt engineering, I am eager to contribute to innovative projects that push the boundaries of AI in real-world applications.</p>
+          <div style="margin-top:10px">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn" href="#contact" style="margin-left:8px">Contact</a>
+          </div>
+        </div>
+      </header>
+
+      <div class="grid">
+        <main class="section">
+          <section id="projects" class="projects">
+            <h2 style="margin-top:0">Selected Projects</h2>
+
+            <div class="project">
+              <h3>Privacy Preserving Deduplication for Joint Cloud Storage</h3>
+              <div class="meta">Java · Cloud Security · Deduplication · Privacy</div>
+              <p class="about" style="margin-top:10px">A secure deduplication solution designed for joint cloud storage that reduces storage costs while preserving user privacy through cryptographic techniques and client-side checks.</p>
+            </div>
+
+            <div class="project">
+              <h3>Movie Review Prediction</h3>
+              <div class="meta">Python · NLP · Scikit-learn · Sentiment Analysis</div>
+              <p class="about" style="margin-top:10px">Built an NLP pipeline to classify movie reviews into sentiment categories using text preprocessing, feature extraction and classic ML models, with evaluation metrics and confusion matrix reporting.</p>
+            </div>
+
+            <div class="project">
+              <h3>House Price Prediction</h3>
+              <div class="meta">Python · Regression · Pandas · Scikit-learn</div>
+              <p class="about" style="margin-top:10px">A supervised learning regression model to predict house prices from features like location, area and amenities — includes feature engineering, cross-validation and model interpretation.</p>
+            </div>
+
+            <div class="project">
+              <h3>KFC Customers Classification</h3>
+              <div class="meta">Python · Streamlit · Plotly · Classification</div>
+              <p class="about" style="margin-top:10px">Customer segmentation and classification project to identify customer types for targeted marketing. Includes an interactive Streamlit dashboard for visualization and insights.</p>
+            </div>
+
+          </section>
+
+          <section id="certifications" style="margin-top:18px">
+            <h2>Certifications</h2>
+            <ul class="certs">
+              <li>Java Full Stack — DurgaSoft</li>
+              <li>Python & Generative AI — Java Home Cloud</li>
+            </ul>
+          </section>
+
+        </main>
+
+        <aside class="section">
+          <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills" style="margin-top:8px">
+              <span class="pill">Java</span>
+              <span class="pill">Python</span>
+              <span class="pill">SQL</span>
+              <span class="pill">Hibernate</span>
+              <span class="pill">Spring Boot</span>
+              <span class="pill">Flask</span>
+              <span class="pill">Streamlit</span>
+              <span class="pill">Git</span>
+              <span class="pill">Postman</span>
+              <span class="pill">Machine Learning</span>
+              <span class="pill">NLP</span>
+              <span class="pill">Prompting</span>
+            </div>
+          </section>
+
+          <section id="contact" style="margin-top:18px">
+            <h2>Contact</h2>
+            <!--<p style="color:var(--muted)">Replace the placeholders below with your actual contact links before publishing.</p>-->
+            <p style="margin-top:8px"><strong>Email</strong><br><a href="mailto:your.sunilmailugani78@gmail.com">your.email@example.com</a></p>
+            <p style="margin-top:6px"><strong>LinkedIn</strong><br><a href="www.linkedin.com/in/insunil" target="_blank">linkedin.com/in/your-linkedin</a></p>
+            <p style="margin-top:6px"><strong>GitHub</strong><br><a href="https://github.com/sunilmailugani/KFC_customer_classification" target="_blank">github.com/your-github</a></p>
+          </section>
+
+        </aside>
+      </div>
+
+      <footer>
+        <div style="font-size:13px;color:var(--muted)">Made with • Java • Python • ML • Generative AI</div>
+        <div class="contact">
+          <a href="#contact">Update Contacts</a>
+          <a href="https://github.com" target="_blank">View on GitHub</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
